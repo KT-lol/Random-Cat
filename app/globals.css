@@ -1,4 +1,5 @@
 @import "tailwindcss";
+/* globals.css に書く */
 
 :root {
   --background: #ffffff;
